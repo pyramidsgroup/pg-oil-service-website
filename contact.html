@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Request a Quote – PG Oil Service, LLC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">PG Oil Service, <span>LLC</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Catalog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">RFQ / Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="products.html">Browse Catalog</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="mb-3">Request a Quote / Contact</h1>
+      <p class="section-subtitle mb-3">
+        Send your equipment list, part numbers, or rig specification and we’ll
+        respond with availability, pricing, and lead times.
+      </p>
+
+      <div class="hero-grid" style="gap: 2rem;">
+        <div>
+          <form action="#" method="post">
+            <label>
+              Company Name
+              <input type="text" name="company" required />
+            </label>
+            <label>
+              Contact Name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Phone (optional)
+              <input type="tel" name="phone" />
+            </label>
+            <label>
+              Country / Destination Port
+              <input type="text" name="country" />
+            </label>
+            <label>
+              Inquiry Type
+              <select name="type">
+                <option value="rig">Complete Drilling Rig</option>
+                <option value="equipment">Rig Equipment & Parts</option>
+                <option value="power">Power Control / VFD / MCC</option>
+                <option value="instrumentation">Instrumentation</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+            <label>
+              Message / Equipment List / Part Numbers
+              <textarea name="message" placeholder="Paste your BOM, part numbers, or describe your requirements."></textarea>
+            </label>
+            <button type="submit" class="btn-submit">Submit RFQ</button>
+          </form>
+        </div>
+
+        <div>
+          <h2 class="mb-2">Contact Details</h2>
+          <p class="mb-2"><strong>PG Oil Service, LLC</strong></p>
+          <p class="mb-2">Houston, Texas, USA</p>
+          <p class="mb-2">Email: info@pgoilservice.com (edit as needed)</p>
+          <p class="mb-2">Phone: +1 (000) 000-0000 (update with your number)</p>
+          <p class="mb-2">
+            For faster processing, please include:
+          </p>
+          <ul>
+            <li>• Rig or project name</li>
+            <li>• Required delivery time frame</li>
+            <li>• Part numbers, OEM references, or detailed descriptions</li>
+            <li>• Shipping incoterms (FOB, CIF, etc.) if already defined</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        © <span id="year"></span> PG Oil Service, LLC. All rights reserved.
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

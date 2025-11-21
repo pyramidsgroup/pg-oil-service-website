@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Catalog – PG Oil Service, LLC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">PG Oil Service, <span>LLC</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Catalog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">RFQ / Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="contact.html">Request a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="mb-3">Product Catalog</h1>
+      <p class="section-subtitle mb-4">
+        This catalog is a sample structure. Replace placeholder items with
+        your real product list, photos, and specifications.
+      </p>
+
+      <!-- Drilling Rigs -->
+      <h2 id="drilling-rigs" class="mb-2">Drilling Rigs</h2>
+      <div class="product-grid mb-4">
+        <div class="product-card">
+          <div class="product-image-placeholder">Rig Package (Image)</div>
+          <div class="product-name">1500 HP AC Land Rig Package</div>
+          <div class="product-meta">Mast, substructure, mud system, solids control</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image-placeholder">Rig Package (Image)</div>
+          <div class="product-name">1000 HP Mechanical Land Rig</div>
+          <div class="product-meta">Ideal for shallow to medium-depth wells</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+      </div>
+
+      <!-- Rig Equipment -->
+      <h2 id="rig-equipment" class="mb-2">Rig Equipment & Parts</h2>
+      <div class="product-grid mb-4">
+        <div class="product-card">
+          <div class="product-image-placeholder">Mud Pump (Image)</div>
+          <div class="product-name">Triplex Mud Pump 1600 HP</div>
+          <div class="product-meta">Modules, liners, pistons, valves, rods</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image-placeholder">Top Drive (Image)</div>
+          <div class="product-name">Top Drive System</div>
+          <div class="product-meta">New / used / reconditioned units</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image-placeholder">Handling Tools (Image)</div>
+          <div class="product-name">Handling Tools & BOP Spares</div>
+          <div class="product-meta">Elevators, slips, tongs, rams, seals</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+      </div>
+
+      <!-- Power Control & Instrumentation -->
+      <h2 id="power-control" class="mb-2">Power Control & Instrumentation</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-image-placeholder">VFD House (Image)</div>
+          <div class="product-name">VFD House & MCC</div>
+          <div class="product-meta">Custom power control solutions</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image-placeholder">Control Cabin (Image)</div>
+          <div class="product-name">Driller Cabin & Consoles</div>
+          <div class="product-meta">Ergonomic layouts & integrated controls</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image-placeholder">Instrumentation (Image)</div>
+          <div class="product-name">Instrumentation Package</div>
+          <div class="product-meta">Pressure, flow, torque, WOB, hookload sensors</div>
+          <div class="product-price">Request Pricing</div>
+          <a href="product-detail.html" class="btn-primary btn-sm">Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        © <span id="year"></span> PG Oil Service, LLC. All rights reserved.
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
